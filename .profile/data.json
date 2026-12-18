@@ -1,33 +1,37 @@
 {
- "key": "5125258",
+ "key": "74e517d4",
  "stars": 0,
- "contributions": 195,
+ "contributions": 196,
  "repos": 17,
  "followers": 3,
  "languages": [
+  [
+   "Go",
+   3004088
+  ],
+  [
+   "TypeScript",
+   1546804
+  ],
+  [
+   "PLpgSQL",
+   639749
+  ],
+  [
+   "HTML",
+   163718
+  ],
   [
    "Java",
    158831
   ],
   [
-   "HTML",
-   115507
-  ],
-  [
-   "Go",
-   38891
-  ],
-  [
    "CSS",
-   22134
+   39401
   ],
   [
    "Python",
-   6799
-  ],
-  [
-   "Kotlin",
-   2194
+   7728
   ]
  ],
  "days": [
@@ -132,7 +136,7 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 5,
     "day": 18,
     "today": true
    },
@@ -151,7 +155,7 @@
    "text": "",
    "fork": false,
    "stars": 0,
-   "language": "HTML",
+   "language": "Go",
    "topics": []
   },
   {
